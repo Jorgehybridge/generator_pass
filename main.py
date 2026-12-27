@@ -21,15 +21,8 @@ def main():
     password = generate_password(length)
 
     print("Contraseña generada:", password)
-
-
 if __name__ == "__main__":
     main()
 
 
-### Qué debes verificar para que funcione
-1. **Ubicación del archivo:** Guarda `main.py` en la **raíz** de la carpeta de tu proyecto.
-2. **Importación requerida:** Como el código incluye `from generator.password_generator import generate_password`, asegúrate de tener una carpeta llamada `generator` y, dentro de ella, un archivo llamado `password_generator.py` con la función `generate_password` definida[cite: 4].
-3. **Cómo probarlo:** Una vez que tengas ambos archivos listos, puedes ejecutarlo en tu terminal pasando la longitud deseada como argumento, por ejemplo:
-   ```bash
-   python main.py 12
+
