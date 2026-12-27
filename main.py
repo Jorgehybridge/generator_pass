@@ -25,7 +25,7 @@ def main():
 
 if __name__ == "__main__":
     main()
-```[cite: 4]
+
 
 ### Qué debes verificar para que funcione
 1. **Ubicación del archivo:** Guarda `main.py` en la **raíz** de la carpeta de tu proyecto.
