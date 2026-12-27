@@ -21,6 +21,8 @@ def main():
     password = generate_password(length)
 
     print("Contraseña generada:", password)
+
+
 if __name__ == "__main__":
     main()
 
